@@ -1,0 +1,20 @@
+{
+  "name": "muru",
+  "package": "muru",
+  "version": "1.0.0",
+  "title": "مكتبة muru — مكتبة muru للغة APL للغة APL",
+  "description": "مكتبة muru للغة APL. كلمات عربية للغة APL تلف حزمة muru.",
+  "entry": "muru_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "muru"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "muru"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-muru"
+}
