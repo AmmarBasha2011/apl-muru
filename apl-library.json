@@ -3,7 +3,7 @@
  "package": "muru",
  "version": "1.0.0",
  "title": "مكتبة muru للغة APL",
- "description": "مكتبة muru للغة APL. كلمات عربية للغة APL تلف حزمة muru.",
+ "description": "بيئة تشغيل لتطبيقات WSGI وASGI بأسماء عربية: تسجيل التطبيقات ومقابس WebSocket.",
  "entry": "muru_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
