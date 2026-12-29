@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة muru للغة APL
 
 مكتبة muru للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `muru`.
